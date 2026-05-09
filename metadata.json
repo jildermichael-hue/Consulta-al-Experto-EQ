@@ -1,0 +1,6 @@
+{
+  "name": "Consulta al Experto EQ",
+  "description": "Plataforma de consulta técnica basada en NotebookLM para expertos de Equilibria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
